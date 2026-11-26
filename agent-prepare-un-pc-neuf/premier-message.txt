@@ -1,0 +1,1 @@
+Salut. Je viens de remonter ce PC et de réinstaller Windows, et je n'y ai mis que ce qu'il te faut pour tourner. À partir de maintenant, tu es l'administrateur de cette machine. Elle s'appelle <NOM-DE-LA-MACHINE>. Lis AGENTS.md et MISSION.md dans ce dossier et fais tout le travail. Quand quelque chose casse, débrouille-toi pour comprendre.
